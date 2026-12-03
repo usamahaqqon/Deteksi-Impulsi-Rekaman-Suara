@@ -1,0 +1,70 @@
+{
+  "spike_anchors": [
+    6.11561918258667,
+    9.907004833221436,
+    13.698390483856201
+  ],
+  "lkurt_anchors": [
+    0.5470187927920511,
+    0.925391127841259,
+    1.3037634628904669
+  ],
+  "threshold": 0.3,
+  "info": {
+    "cv_accuracy": 0.8718750000000001,
+    "percentiles": [
+      50,
+      25,
+      80,
+      40
+    ],
+    "train": {
+      "n": 320,
+      "accuracy": 0.871875,
+      "precision": 0.9103448275862069,
+      "recall": 0.825,
+      "f1": 0.8655737704918033,
+      "tn": 147,
+      "fp": 13,
+      "fn": 28,
+      "tp": 132
+    },
+    "test": {
+      "n": 80,
+      "accuracy": 0.875,
+      "precision": 1.0,
+      "recall": 0.75,
+      "f1": 0.8571428571428571,
+      "tn": 40,
+      "fp": 0,
+      "fn": 10,
+      "tp": 30
+    },
+    "per_class_test": {
+      "can_opening": 1.0,
+      "clapping": 0.375,
+      "door_wood_knock": 1.0,
+      "engine": 1.0,
+      "glass_breaking": 1.0,
+      "mouse_click": 0.375,
+      "rain": 1.0,
+      "sea_waves": 1.0,
+      "vacuum_cleaner": 1.0,
+      "wind": 1.0
+    },
+    "ablation": {
+      "hanya RMS-spike": {
+        "threshold": 10.80808162689209,
+        "test_accuracy": 0.875
+      },
+      "hanya kurtosis": {
+        "threshold": 4.2285843849182125,
+        "test_accuracy": 0.9
+      },
+      "RMS + kurtosis + fuzzy": {
+        "threshold": 0.3,
+        "test_accuracy": 0.875
+      }
+    }
+  }
+}

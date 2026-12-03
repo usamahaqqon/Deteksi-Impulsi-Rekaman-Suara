@@ -1,0 +1,4 @@
+Contoh klip dari fold 5 (data uji) ESC-50 yang terklasifikasi benar oleh model.
+contoh_1: ketukan pintu (impulsif) | contoh_2: kaca pecah (impulsif) | contoh_3: hujan (non-impulsif) | contoh_4: mesin (non-impulsif)
+contoh_5_gabungan_20s: gabungan 4 klip berurutan 5 detik: mesin -> kaca pecah -> hujan -> ketukan pintu (untuk memperlihatkan lokasi kejadian pada audio panjang).
+Sumber: ESC-50 (CC BY-NC 3.0), https://github.com/karolpiczak/ESC-50
